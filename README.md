@@ -19,3 +19,4 @@ dá baixa automática no estoque e calcula o lucro na aba Vendas.
 **Segurança**
 Valida dígitos verificadores (EAN/UPC), bloqueia leituras duplicadas,
 emite alertas sonoros e mantém as planilhas protegidas contra edição manual.
+Não esqueça de desbloquear o arquivo para utilização de macros nas propriedades dele.
